@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // El botón conoce y llama a mano a todo lo que tiene que pasar cuando se hace click.
-public class Main {
+public class ObserverM {
     public static void main(String[] args) {
         new Boton().click();
     }

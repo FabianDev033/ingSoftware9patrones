@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // El que USA la notificación también decide y CREA la clase concreta con new + if.
-public class Main {
+public class FactoryMethodM {
     public static void main(String[] args) {
         ServicioAvisos servicio = new ServicioAvisos();
         servicio.avisar("EMAIL", "Tu turno es mañana");

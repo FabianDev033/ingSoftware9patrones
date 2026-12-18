@@ -55,6 +55,6 @@ Agregar `class ClaseOnline implements Servicio` y meterla dentro de un paquete.
 ## Cómo correrlo
 
 ```sh
-cd 05-composite/malo  && java Main.java
-cd 05-composite/bueno && java Main.java
+cd 05-composite/malo  && java CompositeM.java
+cd 05-composite/bueno && java CompositeB.java
 ```

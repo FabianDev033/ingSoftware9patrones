@@ -55,6 +55,6 @@ Agregar `class Listo implements Estado` entre `EnPreparacion` y `Entregado`.
 ## Cómo correrlo
 
 ```sh
-cd 09-state/malo  && java Main.java
-cd 09-state/bueno && java Main.java
+cd 09-state/malo  && java StateM.java
+cd 09-state/bueno && java StateB.java
 ```

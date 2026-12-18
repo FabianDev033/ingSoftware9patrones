@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // Todos los medios de pago viven en un if/else dentro del carrito.
-public class Main {
+public class StrategyM {
     public static void main(String[] args) {
         Carrito carrito = new Carrito();
         carrito.pagar("TARJETA", 1000);

@@ -3,7 +3,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class Main {
+public class CompositeB {
     public static void main(String[] args) {
         Paquete combo = new Paquete("Combo Fitness", 0.10);
         combo.agregar(new Clase("Musculación", 15000));

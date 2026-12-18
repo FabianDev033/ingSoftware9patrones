@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // Una subclase por cada combinación de poderes: explosión de clases.
-public class Main {
+public class DecoratorM {
     public static void main(String[] args) {
         System.out.println(new Jugador().atacar());
         System.out.println(new JugadorFuego().atacar());

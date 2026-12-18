@@ -55,6 +55,6 @@ Agregar aderezo: un atributo en `Pedido` y en `Builder`, y el método `aderezo(S
 ## Cómo correrlo
 
 ```sh
-cd 02-builder/malo  && java Main.java
-cd 02-builder/bueno && java Main.java
+cd 02-builder/malo  && java BuilderM.java
+cd 02-builder/bueno && java BuilderB.java
 ```

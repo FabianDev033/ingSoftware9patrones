@@ -21,9 +21,9 @@ classDiagram
         +setColor(String) void
         +dibujar() void
     }
-    class Main
+    class PrototypeB
     Forma <|.. Circulo
-    Main ..> Forma : pide clonar()
+    PrototypeB ..> Forma : pide clonar()
 ```
 
 ## Lado malo vs. lado bueno
@@ -51,6 +51,6 @@ Agregar `class Cuadrado implements Forma` con su `clonar()`, o una lista de etiq
 ## Cómo correrlo
 
 ```sh
-cd 03-prototype/malo  && java Main.java
-cd 03-prototype/bueno && java Main.java
+cd 03-prototype/malo  && java PrototypeM.java
+cd 03-prototype/bueno && java PrototypeB.java
 ```

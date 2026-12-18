@@ -1,6 +1,6 @@
 // BUENO: Factory Method + SOLID.
 // Cada creador concreto decide qué notificación crear; el código que la usa no hace new.
-public class Main {
+public class FactoryMethodB {
     public static void main(String[] args) {
         Creador[] creadores = { new CreadorEmail(), new CreadorSms() };
         for (Creador c : creadores) {

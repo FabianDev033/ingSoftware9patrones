@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // El estado es un String y cada acción es un if/else sobre él.
-public class Main {
+public class StateM {
     public static void main(String[] args) {
         Pedido p = new Pedido();
         p.avanzar();     // Recibido -> En preparación

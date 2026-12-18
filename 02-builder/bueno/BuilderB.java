@@ -1,6 +1,6 @@
 // BUENO: Builder + SOLID.
 // El pedido se arma paso a paso; solo se llama a lo que se necesita.
-public class Main {
+public class BuilderB {
     public static void main(String[] args) {
         Pedido p1 = new Pedido.Builder("Hamburguesa")
                 .bebida("Coca")

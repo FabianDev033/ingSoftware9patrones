@@ -64,6 +64,6 @@ Agregar WhatsApp: `class WhatsApp implements Notificacion` y `class CreadorWhats
 ## Cómo correrlo
 
 ```sh
-cd 01-factory-method/malo  && java Main.java
-cd 01-factory-method/bueno && java Main.java
+cd 01-factory-method/malo  && java FactoryMethodM.java
+cd 01-factory-method/bueno && java FactoryMethodB.java
 ```

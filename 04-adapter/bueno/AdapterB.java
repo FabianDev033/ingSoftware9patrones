@@ -1,6 +1,6 @@
 // BUENO: Adapter + SOLID.
 // El adaptador traduce la interfaz vieja a la que espera el cliente.
-public class Main {
+public class AdapterB {
     public static void main(String[] args) {
         Cliente cliente = new Cliente();
         cliente.imprimir(new ImpresoraNueva(), "Factura 001");

@@ -1,6 +1,6 @@
 // BUENO: Decorator + SOLID.
 // Cada poder envuelve al jugador y le suma algo; se apilan en tiempo de ejecución.
-public class Main {
+public class DecoratorB {
     public static void main(String[] args) {
         Jugador j = new JugadorBasico();
         System.out.println(j.atacar());

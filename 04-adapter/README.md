@@ -56,6 +56,6 @@ Una impresora láser con `printLaser(String)`: crear `LaserAdapter implements Im
 ## Cómo correrlo
 
 ```sh
-cd 04-adapter/malo  && java Main.java
-cd 04-adapter/bueno && java Main.java
+cd 04-adapter/malo  && java AdapterM.java
+cd 04-adapter/bueno && java AdapterB.java
 ```

@@ -1,6 +1,6 @@
 // BUENO: Prototype + SOLID.
 // El objeto sabe clonarse a sí mismo; el cliente solo pide una copia.
-public class Main {
+public class PrototypeB {
     public static void main(String[] args) {
         Circulo base = new Circulo(15, "Rojo", 3);
 

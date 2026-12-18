@@ -4,7 +4,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class Main {
+public class CompositeM {
     public static void main(String[] args) {
         Paquete combo = new Paquete("Combo Fitness");
         combo.agregar(new Clase("Musculación", 15000));

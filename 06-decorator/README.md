@@ -57,6 +57,6 @@ Agregar `class ConHielo extends JugadorDecorator` y apilarla: `new ConHielo(new 
 ## Cómo correrlo
 
 ```sh
-cd 06-decorator/malo  && java Main.java
-cd 06-decorator/bueno && java Main.java
+cd 06-decorator/malo  && java DecoratorM.java
+cd 06-decorator/bueno && java DecoratorB.java
 ```

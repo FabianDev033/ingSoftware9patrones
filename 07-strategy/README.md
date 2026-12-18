@@ -55,6 +55,6 @@ Agregar `class PagoMercadoPago implements EstrategiaPago` y usarla con `setEstra
 ## Cómo correrlo
 
 ```sh
-cd 07-strategy/malo  && java Main.java
-cd 07-strategy/bueno && java Main.java
+cd 07-strategy/malo  && java StrategyM.java
+cd 07-strategy/bueno && java StrategyB.java
 ```

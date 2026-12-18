@@ -56,6 +56,6 @@ Agregar `class LogObservador implements Observador` y `boton.suscribir(new LogOb
 ## Cómo correrlo
 
 ```sh
-cd 08-observer/malo  && java Main.java
-cd 08-observer/bueno && java Main.java
+cd 08-observer/malo  && java ObserverM.java
+cd 08-observer/bueno && java ObserverB.java
 ```

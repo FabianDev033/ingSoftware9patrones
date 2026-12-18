@@ -3,7 +3,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class Main {
+public class ObserverB {
     public static void main(String[] args) {
         Boton boton = new Boton();
         boton.suscribir(new GuardarObservador());

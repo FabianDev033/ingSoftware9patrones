@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // Para copiar un círculo, el cliente tiene que conocer y copiar cada atributo a mano.
-public class Main {
+public class PrototypeM {
     public static void main(String[] args) {
         Circulo base = new Circulo(15, "Rojo", 3);
 

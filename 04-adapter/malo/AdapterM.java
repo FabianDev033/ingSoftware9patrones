@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // El cliente conoce las dos impresoras y pregunta cuál es para llamar al método correcto.
-public class Main {
+public class AdapterM {
     public static void main(String[] args) {
         Cliente cliente = new Cliente();
         cliente.imprimir(new ImpresoraNueva(), "Factura 001");

@@ -1,6 +1,6 @@
 // BUENO: Strategy + SOLID.
 // Cada medio de pago es una estrategia; el carrito la recibe y la puede cambiar en ejecución.
-public class Main {
+public class StrategyB {
     public static void main(String[] args) {
         Carrito carrito = new Carrito();
 

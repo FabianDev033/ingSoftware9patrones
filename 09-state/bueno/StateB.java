@@ -1,6 +1,6 @@
 // BUENO: State + SOLID.
 // Cada estado es una clase con su comportamiento; el pedido delega y no tiene ningún if.
-public class Main {
+public class StateB {
     public static void main(String[] args) {
         Pedido p = new Pedido();
         p.avanzar();     // Recibido -> En preparación

@@ -1,6 +1,6 @@
 // MALO: sin patrón y sin SOLID.
 // Constructor "telescópico": muchos parámetros, varios opcionales, en un orden que hay que adivinar.
-public class Main {
+public class BuilderM {
     public static void main(String[] args) {
         // ¿Qué es cada null? ¿Qué es el true? Se lee mal y es fácil equivocarse.
         Pedido p1 = new Pedido("Hamburguesa", "Coca", null, true);

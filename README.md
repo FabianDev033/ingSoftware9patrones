@@ -37,11 +37,11 @@ OCP aparece en los nueve: la idea común es que lo nuevo se agrega con una clase
 
 ## Cómo correr un ejemplo
 
-Con Java 11 o más nuevo, cada `Main.java` se ejecuta sin compilar aparte:
+Con Java 11 o más nuevo, cada archivo se ejecuta sin compilar aparte. Cada patrón tiene dos: `<Patrón>M.java` (versión mala) y `<Patrón>B.java` (versión buena):
 
 ```sh
 cd 07-strategy/bueno
-java Main.java
+java StrategyB.java
 ```
 
-Si en la consola de Windows salen mal los acentos: `java -Dstdout.encoding=UTF-8 Main.java`.
+Si en la consola de Windows salen mal los acentos: `java -Dstdout.encoding=UTF-8 StrategyB.java`.
